@@ -1,4 +1,4 @@
-# 更新时间:2026-12-01 15:24:28
+# 更新时间:2026-12-02 13:09:36
 payload:
   - DOMAIN-KEYWORD,anthropic
   - DOMAIN-KEYWORD,claude
