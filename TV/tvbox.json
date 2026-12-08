@@ -22,7 +22,7 @@
       "key": "yinghuazy",
       "name": "樱花资源",
       "type": 1,
-      "api": "https://m3u8.apiyhzy.com/api.php/provide/vod",
+      "api": "https://feiyangzy.feiyangs.cn/yinghuazy",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -49,7 +49,7 @@
       "key": "tianyazy",
       "name": "天涯资源",
       "type": 1,
-      "api": "https://tyyszyapi.com/api.php/provide/vod",
+      "api": "https://feiyangzy.feiyangs.cn/tianyazy",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -76,7 +76,7 @@
       "key": "okzy",
       "name": "OK资源", 
       "type": 1,
-      "api": "https://okzy.feiyangs.cn",
+      "api": "https://feiyangzy.feiyangs.cn/okzy",
       "searchable": 1, 
       "quickSearch": 1, 
       "filterable": 1
@@ -85,7 +85,7 @@
       "key": "wushuiyinzy",
       "name": "无水印资源",
       "type": 1,
-      "api": "https://api.wsyzy.net/api.php/provide/vod",
+      "api": "https://feiyangzy.feiyangs.cn/wushuiyinzy",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -112,7 +112,7 @@
       "key": "yayazy",
       "name": "鸭鸭资源",
       "type": 1,
-      "api": "https://cj.yayazy.net/api.php/provide/vod",
+      "api": "https://feiyangzy.feiyangs.cn/yayazy",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -166,7 +166,7 @@
       "key": "suonizy",
       "name": "索尼资源",
       "type": 1,
-      "api": "https://suoniapi.com/api.php/provide/vod",
+      "api": "https://feiyangzy.feiyangs.cn/suonizy",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -175,7 +175,7 @@
       "key": "jisuzy",
       "name": "极速资源",
       "type": 1,
-      "api": "https://jszyapi.com/api.php/provide/vod",
+      "api": "https://feiyangzy.feiyangs.cn/jisuzy",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -202,7 +202,7 @@
       "key": "kuaichezy",
       "name": "快车资源",
       "type": 1,
-      "api": "https://caiji.kuaichezy.org/api.php/provide/vod",
+      "api": "https://feiyangzy.feiyangs.cn/kuaichezy",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -230,15 +230,6 @@
       "name": "光速资源",
       "type": 1,
       "api": "https://api.guangsuapi.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "wujinzy",
-      "name": "无尽资源",
-      "type": 1,
-      "api": "https://api.wujinapi.me/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -292,7 +283,7 @@
       "key": "niuniuzy",
       "name": "牛牛资源",
       "type": 1,
-      "api": "https://api.niuniuzy.me/api.php/provide/vod",
+      "api": "https://feiyangzy.feiyangs.cn/niuniuzy",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -302,6 +293,15 @@
       "name": "1080资源",
       "type": 1,
       "api": "https://api.yzzy-api.com/inc/apijson.php?ac=list",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "ruyizy",
+      "name": "如意资源",
+      "type": 1,
+      "api": "https://cj.rycjapi.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
