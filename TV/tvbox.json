@@ -74,11 +74,11 @@
     },
     {
       "key": "okzy",
-      "name": "OK资源", 
+      "name": "OK资源",
       "type": 1,
       "api": "https://feiyangzy.feiyangs.cn/okzy",
-      "searchable": 1, 
-      "quickSearch": 1, 
+      "searchable": 1,
+      "quickSearch": 1,
       "filterable": 1
     },
     {
@@ -306,5 +306,14 @@
       "quickSearch": 1,
       "filterable": 1
     }
-  ]
+  ],
+  "lives": [
+    {
+      "type": 0,
+      "name": "tv",
+      "url": "https://tvlive.feiyangs.cn/s/94e2fe77b90c8ed29b45d85a095f6de3a6096d975c12d9d54d333e4a7995fc2e.m3u"
+    }
+  ],
+  "parses": [],
+  "wallpaper": "https://img.feiyangs.cn/file/img/bizhi/qtqkhJwO.png"
 }
